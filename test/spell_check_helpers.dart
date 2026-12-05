@@ -1,9 +1,9 @@
 import 'dart:io' show Process;
 
 import 'package:flutter/gestures.dart' show kSecondaryButton;
-import 'package:material_ui/material_ui.dart';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:emacs_text_field/emacs_text_field.dart';
 

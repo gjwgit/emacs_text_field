@@ -11,9 +11,10 @@ library;
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart'
     show DefaultSpellCheckService, SpellCheckResults;
+
+import 'package:material_ui/material_ui.dart';
 
 import 'package:emacs_text_field/src/aspell_spell_check_service.dart';
 

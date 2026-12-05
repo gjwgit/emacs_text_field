@@ -1,8 +1,7 @@
 import 'dart:io' show Platform;
 
-import 'package:material_ui/material_ui.dart';
-
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'spell_check_helpers.dart';
 
