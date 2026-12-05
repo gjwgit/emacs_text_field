@@ -11,7 +11,7 @@ library;
 import 'dart:io' show Platform, Process;
 
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/material.dart' show TextEditingController, VoidCallback;
+import 'package:flutter/widgets.dart' show TextEditingController, VoidCallback;
 
 /// Attaches a listener to [controller] that writes any non-collapsed
 /// selection to the X11 primary buffer on Linux, enabling middle-click

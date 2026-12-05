@@ -50,7 +50,7 @@ library;
 import 'dart:io' show Platform, Process, ProcessResult;
 
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import 'package:emacs_text_field/src/aspell_spell_check_service.dart';

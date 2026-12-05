@@ -23,7 +23,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  emacs_text_field: ^1.0.0
+  emacs_text_field: ^2.0.0
 ```
 
 Or use a path reference during development:

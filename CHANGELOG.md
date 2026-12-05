@@ -13,6 +13,10 @@ The package is available from
 Coding documentation is available from [solid community
 au](https://solidcommunity.au/docs/solidui)
 
+## 2.0 Material UI
+
++ Move to material_ui. decoration takes InputDecoration [2.0.0 20261206 gjw]
+
 ## 1.0 Stable Release
 
 + Spell check with suggestions/add. Use aspell on Linux [1.0.0 20261028 gjw]

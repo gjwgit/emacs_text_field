@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:emacs_text_field/emacs_text_field.dart';
 
 void main() => runApp(const ExampleApp());
